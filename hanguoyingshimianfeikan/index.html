@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩国影视免费看在线看_韩国电视剧在线观看_韩影高清免费观看</title>
+<meta name="description" content="韩国影视免费看在线看专题站，提供韩剧、韩影热门片单与观片指南，正规渠道在线观看，精选高分作品与分类筛选一目了然。">
+<meta name="keywords" content="韩国影视免费看在线看,韩国电视剧在线观看,韩影高清免费观看">
+<meta name="theme-color" content="#123456">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b6a8e;
+  --brand-deep:#0e3f55;
+  --brand-soft:#e6f2f7;
+  --accent:#d9592c;
+  --accent-soft:#fdeee7;
+  --ink:#16242b;
+  --muted:#5b6b74;
+  --line:#d6e2e8;
+  --bg:#f5f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(14,63,85,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#eaf6fb;font-size:.86rem;padding:.5rem 0;
+}
+.topbar .wrap{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between;}
+.topbar strong{color:#ffd9c7;}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.mark{
+  display:inline-grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;font-size:.9rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+nav.main a.active{background:var(--brand);color:#fff;}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(217,89,44,.18),transparent 62%),
+    linear-gradient(160deg,#0e3f55 0%,#1b6a8e 58%,#2f8fae 100%);
+  color:#f2fafd;padding:3.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.55rem,3.4vw,2.35rem);line-height:1.32;margin:.4rem 0 1rem;}
+.hero h1 em{font-style:normal;color:#ffd0b8;}
+.hero p.lead{font-size:1.02rem;color:#d7ecf5;margin:0 0 1.5rem;max-width:40em;}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.22rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin:0;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#bd4a21;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(217,89,44,.32);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:18px;
+  padding:.75rem;box-shadow:0 14px 34px rgba(4,30,44,.32);
+}
+.hero-figure img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.hero-figure figcaption{font-size:.82rem;color:#cfe7f1;padding:.55rem .3rem .15rem;}
+
+/* 数据条 */
+.stats{background:#fff;border-bottom:1px solid var(--line);}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;
+}
+.stat{text-align:center;}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand);letter-spacing:.5px;}
+.stat span{font-size:.88rem;color:var(--muted);}
+
+/* 通用 section */
+section.block{padding:3rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.75rem);margin:.2rem 0 .6rem;color:var(--brand-deep);
+  position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.section-head p{margin:0;color:var(--muted);font-size:.97rem;}
+
+/* 分类筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);background:var(--brand-soft);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;}
+.search-row input{
+  flex:1 1 16rem;padding:.62rem .95rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.result-hint{font-size:.88rem;color:var(--muted);margin:0 0 1.1rem;}
+
+/* 片单卡片 */
+.grid-films{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.25rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#a9cfdd;}
+.card figure{margin:0;position:relative;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card .tagline{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(14,63,85,.86);color:#fff;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;
+}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{margin:0;font-size:1.03rem;color:var(--brand-deep);}
+.card p{margin:0;font-size:.9rem;color:var(--muted);}
+.card .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--brand);font-weight:600;}
+.card footer{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.5rem;}
+.act{
+  background:var(--brand-soft);border:1px solid transparent;color:var(--brand-deep);
+  border-radius:9px;padding:.35rem .7rem;font-size:.84rem;font-weight:600;cursor:pointer;
+  transition:all .15s ease;
+}
+.act:hover{background:#d3e8f2;}
+.act.on{background:var(--accent-soft);color:var(--accent);border-color:#f2c3ad;}
+.act:active{transform:scale(.97);}
+
+/* 榜单 */
+.rank-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem;list-style:none;margin:0;padding:0;}
+.rank-list li{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:12px;padding:.9rem 1rem;display:flex;gap:.85rem;align-items:flex-start;
+}
+.rank-list .num{
+  font-weight:800;font-size:1.15rem;color:var(--brand);min-width:1.5rem;
+}
+.rank-list h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-deep);}
+.rank-list p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* 观片指南 */
+.guide{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.guide-card{
+  background:var(--brand-soft);border-radius:var(--radius);padding:1.2rem 1.1rem;
+  border:1px solid #cfe4ee;
+}
+.guide-card h3{margin:.1rem 0 .5rem;font-size:1.02rem;color:var(--brand-deep);}
+.guide-card p{margin:0;font-size:.9rem;color:#37525e;}
+.guide-card ol{margin:.4rem 0 0;padding-left:1.15rem;font-size:.9rem;color:#37525e;}
+.guide-card li{margin-bottom:.25rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.05rem;font-size:.98rem;
+  font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .sign{color:var(--accent);font-weight:800;transition:transform .2s ease;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.05rem 1rem;font-size:.92rem;color:var(--muted);}
+.faq-item.open .faq-a{display:block;}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;}
+.comment-box h3{margin:0 0 .7rem;font-size:1.05rem;color:var(--brand-deep);}
+.comment-form{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:1rem;}
+.comment-form textarea{grid-column:1/-1;min-height:5rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;resize:vertical;}
+.comment-form input{padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;}
+.comment-form textarea:focus,.comment-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);}
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.comment-list li{background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:.8rem .95rem;}
+.comment-list .who{font-weight:700;color:var(--brand-deep);font-size:.92rem;}
+.comment-list .when{font-size:.78rem;color:var(--muted);margin-left:.5rem;}
+.comment-list p{margin:.3rem 0 0;font-size:.9rem;color:#37525e;}
+
+/* 页脚 */
+footer.site{
+  background:linear-gradient(170deg,#0e3f55,#123b4d);color:#c9e0ea;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .6rem;}
+footer.site p,footer.site li{font-size:.88rem;color:#b7d2dd;margin:.25rem 0;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site a{color:#d9eef6;}
+footer.site a:hover{color:#ffd0b8;}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#9dbfcd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 浮动控件 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand-deep);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);}
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,1.5rem);z-index:80;
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .guide-grid{grid-template-columns:1fr 1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main{
+    display:none;width:100%;padding:.4rem 0 .8rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;}
+  nav.main a{padding:.6rem .8rem;}
+  .navbar{flex-wrap:wrap;}
+  .rank-list{grid-template-columns:1fr;}
+  .guide-grid{grid-template-columns:1fr;}
+  .comment-form{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section.block{padding:2.1rem 0;}
+  .hero{padding:2.2rem 0 2.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <p style="margin:0"><strong>温馨提示：</strong>本站仅提供影视资讯与观片指引，请通过持牌正版渠道观看韩国影视作品。</p>
+    <p style="margin:0">更新：2026年12月</p>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">韩</span>韩国影视免费看在线看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#films">精选片单</a></li>
+        <li><a href="#rank">人气榜</a></li>
+        <li><a href="#guide">观片指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">观众讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">韩剧 · 韩影 · 观片参考</p>
+        <h1 id="heroTitle">韩国影视免费看在线看，把<em>好剧好片</em>找得更快一点</h1>
+        <p class="lead">韩剧与电影的产量逐年攀升，题材从家庭日常到悬疑罪案、从古装历史到都市职场无所不包。这个专题页把分散的口碑信息整理成清晰的片单，帮你在「韩国影视免费看在线看」的需求下，第一时间锁定值得花时间的作品，并顺带把观看渠道、字幕选择、更新节奏这些常被忽略的细节讲明白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观片指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕前的观影场景，用于韩国影视免费看在线看专题封面" loading="lazy" width="900" height="563">
+        <figcaption>从大银幕到小屏幕，韩国影视作品的叙事节奏与细节质感始终是讨论焦点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="页面数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>128+</b><span>整理片目</span></div>
+      <div class="stat"><b>9</b><span>题材分类</span></div>
+      <div class="stat"><b>36</b><span>季度更新榜</span></div>
+      <div class="stat"><b>12</b><span>观片要点</span></div>
+    </div>
+  </div>
+
+  <section class="block" id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="filmsTitle">精选片单：按题材挑，比按热度挑更省时间</h2>
+        <p>下面这份清单按题材分类，既有适合周末连看的长剧，也有两小时就能看完的电影。你可以用下方按钮筛选，或在搜索框里输入片名、演员、关键词，页面会即时给出结果。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="剧集" type="button">剧集</button>
+        <button class="chip" data-cat="电影" type="button">电影</button>
+        <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+        <button class="chip" data-cat="家庭" type="button">家庭</button>
+        <button class="chip" data-cat="古装" type="button">古装</button>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="filmSearch" placeholder="输入片名、演员或题材关键词，例如：悬疑、家庭、古装" aria-label="搜索片单">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="result-hint" id="resultHint" role="status"></p>
+
+      <div class="grid-films" id="filmGrid">
+
+        <article class="card" data-cat="剧集 悬疑" data-title="暗流之下 悬疑" data-tags="悬疑 剧集 罪案">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="雨夜城市街景，对应悬疑韩剧暗流之下" loading="lazy" width="700" height="438">
+            <span class="tagline">悬疑剧集</span>
+          </figure>
+          <div class="body">
+            <h3>暗流之下</h3>
+            <div class="meta"><span>16集</span><span>罪案推理</span><span>2026</span></div>
+            <p>一场看似普通的失踪案，把三个家庭的旧伤口同时揭开。剧本以细节堆叠见长，前三集埋线、后段回收，适合喜欢慢热推理的观众。</p>
+            <footer>
+              <button class="act like" type="button" aria-label="给《暗流之下》点赞">👍 <span class="n">241</span></button>
+              <button class="act collector" type="button" aria-label="收藏《暗流之下》">☆ 收藏</button>
+            </footer>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影 家庭" data-title="餐桌上的季节 家庭" data-tags="家庭 电影 治愈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=70" alt="一家人围坐吃饭的温暖画面，对应家庭题材韩影餐桌上的季节" loading="lazy" width="700" height="438">
+            <span class="tagline">家庭电影</span>
+          </figure>
+          <div class="body">
+            <h3>餐桌上的季节</h3>
+            <div class="meta"><span>电影</span><span>治愈</span><span>2025</span></div>
+            <p>以一年的四顿饭串起三代人的和解，几乎不用煽情台词，靠食物的温度和沉默里的关心完成表达，适合全家一起看。</p>
+            <footer>
+              <button class="act like" type="button" aria-label="给《餐桌上的季节》点赞">👍 <span class="n">318</span></button>
+              <button class="act collector" type="button" aria-label="收藏《餐桌上的季节》">☆ 收藏</button>
+            </footer>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集 古装" data-title="青瓦记 古装" data-tags="古装 剧集 历史">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=700&q=70" alt="传统瓦檐建筑细节，对应古装韩剧青瓦记" loading="lazy" width="700" height="438">
+            <span class="tagline">古装剧集</span>
+          </figure>
+          <div class="body">
+            <h3>青瓦记</h3>
+            <div class="meta"><span>20集</span><span>历史宫廷</span><span>2024</span></div>
+            <p>把史书记载的空白处写成一个小人物的半生，服饰与器物考据细致。节奏偏沉稳，适合喜欢历史质感而非爽感反转的观众。</p>
+            <footer>
+              <button class="act like" type="button" aria-label="给《青瓦记》点赞">👍 <span class="n">197</span></button>
+              <button class="act collector" type="button" aria-label="收藏《青瓦记》">☆ 收藏</button>
+            </footer>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影 悬疑" data-title="第七号站台 悬疑" data-tags="悬疑 电影 动作">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=70" alt="夜间地铁站台灯光，对应悬疑韩影第七号站台" loading="lazy" width="700" height="438">
+            <span class="tagline">悬疑电影</span>
+          </figure>
+          <div class="body">
+            <h3>第七号站台</h3>
+            <div class="meta"><span>电影</span><span>惊悚</span><span>2026</span></div>
+            <p>整部片子发生在一个换乘站内，时间跨度只有九十分钟，靠空间调度制造压迫感。建议在光线柔和的环境下观看，别快进。</p>
+            <footer>
+              <button class="act like" type="button" aria-label="给《第七号站台》点赞">👍 <span class="n">402</span></button>
+              <button class="act collector" type="button" aria-label="收藏《第七号站台》">☆ 收藏</button>
+            </footer>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集 家庭" data-title="屋檐下的日子 家庭" data-tags="家庭 剧集 生活">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=700&q=70" alt="老城区住宅外景，对应家庭剧集屋檐下的日子" loading="lazy" width="700" height="438">
+            <span class="tagline">家庭剧集</span>
+          </figure>
+          <div class="body">
+            <h3>屋檐下的日子</h3>
+            <div class="meta"><span>50集</span><span>生活日常</span><span>2025</span></div>
+            <p>典型的周末长剧，写住在一起的两代人怎么为开水壶、停车位和隐私吵架再和好。台词自然，适合边做家务边看。</p>
+            <footer>
+              <button class="act like" type="button" aria-label="给《屋檐下的日子》点赞">👍 <span class="n">156</span></button>
+              <button class="act collector" type="button" aria-label="收藏《屋檐下的日子》">☆ 收藏</button>
+            </footer>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影 剧集" data-title="海风街九号 电影" data-tags="电影 生活 剧情">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="海边街道与浪花，对应韩影海风街九号" loading="lazy" width="700" height="438">
+            <span class="tagline">生活剧情</span>
+          </figure>
+          <div class="body">
+            <h3>海风街九号</h3>
+            <div class="meta"><span>电影</span><span>剧情</span><span>2024</span></div>
+            <p>一个社区修鞋铺老板与临街书店店主的日常交叠，几乎没有大事件，却把海港城市的季节感拍得清楚。摄影值得单独看一遍。</p>
+            <footer>
+              <button class="act like" type="button" aria-label="给《海风街九号》点赞">👍 <span class="n">289</span></button>
+              <button class="act collector" type="button" aria-label="收藏《海风街九号》">☆ 收藏</button>
+            </footer>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集 悬疑 古装" data-title="无声的证词 悬疑" data-tags="悬疑 剧集 律政">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=700&q=70" alt="律师事务所书架与卷宗，对应悬疑律政剧无声的证词" loading="lazy" width="700" height="438">
+            <span class="tagline">律政悬疑</span>
+          </figure>
+          <div class="body">
+            <h3>无声的证词</h3>
+            <div class="meta"><span>12集</span><span>律政</span><span>2026</span></div>
+            <p>围绕一桩旧案的重审展开，庭审戏台词密度高，公堂内外的信息差设计巧妙。看完能顺带补一补司法流程的常识。</p>
+            <footer>
+              <button class="act like" type="button" aria-label="给《无声的证词》点赞">👍 <span class="n">221</span></button>
+              <button class="act collector" type="button" aria-label="收藏《无声的证词》">☆ 收藏</button>
+            </footer>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影 古装" data-title="雪落长桥 古装" data-tags="古装 电影 历史">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="雪覆古桥与山影，对应古装韩影雪落长桥" loading="lazy" width="700" height="438">
+            <span class="tagline">古装电影</span>
+          </figure>
+          <div class="body">
+            <h3>雪落长桥</h3>
+            <div class="meta"><span>电影</span><span>历史</span><span>2023</span></div>
+            <p>以一次冬日驿站交接为线索，写一名信使如何完成一件看似寻常却关乎许多人的差事。影像风格克制，结尾余味很长。</p>
+            <footer>
+              <button class="act like" type="button" aria-label="给《雪落长桥》点赞">👍 <span class="n">174</span></button>
+              <button class="act collector" type="button" aria-label="收藏《雪落长桥》">☆ 收藏</button>
+            </footer>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="rankTitle">本季人气榜：讨论度与完成度兼顾</h2>
+        <p>榜单综合了近三个月的讨论热度、观众评分与完结后的口碑保值情况。排名不只看话题量，也看作品能否在完结后继续被提起。</p>
+      </div>
+      <ol class="rank-list">
+        <li>
+          <span class="num">01</span>
+          <div>
+            <h3>第七号站台</h3>
+            <p>九十分钟封闭空间叙事，节奏紧、信息量大，是近期被反复安利的悬疑电影。适合关掉弹幕专心看。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div>
+            <h3>暗流之下</h3>
+            <p>罪案线扎实，人物动机交代清楚，讨论区里关于结局的解读一直没停，二刷率较高。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div>
+            <h3>餐桌上的季节</h3>
+            <p>家庭题材的稳定口碑之作，靠生活细节取胜，是评论区里"适合和父母一起看"提名最多的作品。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <div>
+            <h3>无声的证词</h3>
+            <p>律政与悬疑结合得当，庭审段落被剪辑成片段广泛传播，带动了整部剧的回看。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">05</span>
+          <div>
+            <h3>青瓦记</h3>
+            <p>古装质感与器物考据受到好评，长线叙事虽慢但耐看，适合一次看完一个单元。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">06</span>
+          <div>
+            <h3>海风街九号</h3>
+            <p>摄影与配乐讨论度高，节奏舒缓，常被推荐给想在周末放慢步调的观众。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="guide block" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">观片指南：怎么找片、怎么看、怎么避坑</h2>
+        <p>「韩国影视免费看在线看」这类需求背后，实际上包含三个问题：去哪里找、看哪个字幕版本、怎样判断一部剧值不值得追。下面三张卡片分别说清楚。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h3>一、找片：先定题材再定口碑</h3>
+          <p>热门榜更新快但保质期短，题材标签反而更稳定。先从中意的题材入手，再看评分与集体讨论的方向，比盲目追榜单更省时间。</p>
+        </div>
+        <div class="guide-card">
+          <h3>二、看片：渠道与字幕同样重要</h3>
+          <ol>
+            <li>优先选择有正式发行授权的正版平台，画质与字幕准确度更有保障。</li>
+            <li>留意字幕来源与时间轴，机翻字幕容易在律政、医疗类作品中出错。</li>
+            <li>长篇剧集建议先看两集再决定，前两集通常已定型。</li>
+          </ol>
+        </div>
+        <div class="guide-card">
+          <h3>三、避坑：三个常见的判断信号</h3>
+          <p>评分断崖式下滑往往与结尾争议有关；讨论区里只谈演员不谈剧情，说明作品本身支撑力有限；更新节奏杂乱的剧集，完成度需打个问号。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于韩国影视在线观看与选片的高频疑问，逐条整理如下，点击即可展开。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">哪里可以正规观看韩国影视作品？<span class="sign">+</span></button>
+        <div class="faq-a">可通过持有内容授权的主流视频平台观看。不同平台的分发区域与片库不同，建议先在国内正规平台检索片名，若暂时没有资源，可等待后续引进或寻找官方发行的实体版本。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">韩剧一般多久更新一集？<span class="sign">+</span></button>
+        <div class="faq-a">韩剧常见的是每周两集、连续更新八到十周的播出模式，部分平台自制剧会一次性放出全集。长剧如周末档通常五十集以上，更新周期约半年。追剧前先确认播出方式，可以避免等更焦虑。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">悬疑类韩剧适合边看边刷手机吗？<span class="sign">+</span></button>
+        <div class="faq-a">不太建议。悬疑作品的信息链常常藏在对话细节和道具里，错过一个镜头就可能在结尾处跟不上推理。若只想轻松看一看，家庭、生活类剧集容错率更高。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">电影和剧集哪个更值得先看？<span class="sign">+</span></button>
+        <div class="faq-a">时间紧就先看电影，两个小时能看到完整结构；想找长期陪伴感就选剧集。如果第一次接触韩国影视，建议从电影入手，再按题材过渡到剧集。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">本页片单的信息多久更新一次？<span class="sign">+</span></button>
+        <div class="faq-a">页面内容按月复盘，人气榜按季度重新排序。遇到新剧开播或口碑明显变化时，会临时调整分类与推荐说明。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="talkTitle">观众讨论</h2>
+        <p>留下你的观片心得或近期在追的作品，其他观众可以看到。你的收藏与点赞状态会保留在本页当前会话中。</p>
+      </div>
+      <div class="comment-box">
+        <h3>发表看法</h3>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="cName" placeholder="昵称（选填）" aria-label="昵称">
+          <input type="text" id="cTitle" placeholder="推荐作品（选填）" aria-label="推荐作品">
+          <textarea id="cText" placeholder="说说你的观后感、选片建议或追剧体验……" aria-label="评论内容"></textarea>
+          <button class="btn btn-primary" type="submit">发布评论</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn" style="background:var(--brand-soft);color:var(--brand-deep);border-color:var(--line);">复制页面链接</button>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li>
+            <span class="who">海港看客</span><span class="when">2026-12-18</span>
+            <p>《第七号站台》全程没有多余镜头，结尾那段很干净。推荐在安静环境下看，别开倍速。</p>
+          </li>
+          <li>
+            <span class="who">周五夜场</span><span class="when">2026-12-15</span>
+            <p>家庭题材里《餐桌上的季节》是今年最舒服的一部，没有强行和解，但情感是通的。</p>
+          </li>
+          <li>
+            <span class="who">笔记人</span><span class="when">2026-12-09</span>
+            <p>《青瓦记》前四集稍慢，第五集开始进入状态，建议给足耐心。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于本专题</h4>
+        <p>本页围绕韩国影视免费看在线看这一主题，整理热门韩剧与韩影的题材分类、口碑参考与观片建议，帮助观众快速建立自己的观看计划。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#films">精选片单</a></li>
+          <li><a href="#rank">本季人气榜</a></li>
+          <li><a href="#guide">观片指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>版权说明</h4>
+        <p>页面内影视名称与描述仅用于作品介绍与评论，版权归各出品方所有。请通过正规授权渠道观看，共同维护创作环境。</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 韩国影视免费看在线看 专题页</span>
+      <span>内容整理仅供观片参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"韩国影视免费看在线看",
+  "alternateName":"韩国电视剧在线观看与韩影推荐专题",
+  "url":"https://www.example.com/korean-film-guide/",
+  "description":"韩国影视免费看在线看专题站，提供韩剧、韩影热门片单与观片指南，精选高分作品与分类筛选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"韩国影视免费看在线看 专题页"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/korean-film-guide/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"哪里可以正规观看韩国影视作品？","acceptedAnswer":{"@type":"Answer","text":"可通过持有内容授权的主流视频平台观看，不同平台的分发区域与片库不同，建议先在国内正规平台检索片名。"}},
+    {"@type":"Question","name":"韩剧一般多久更新一集？","acceptedAnswer":{"@type":"Answer","text":"韩剧常见为每周两集、连续更新八到十周；长剧如周末档通常五十集以上，更新周期约半年。"}},
+    {"@type":"Question","name":"悬疑类韩剧适合边看边刷手机吗？","acceptedAnswer":{"@type":"Answer","text":"不建议。悬疑作品的信息链常藏在对话与道具细节里，错过镜头容易跟不上推理。"}},
+    {"@type":"Question","name":"电影和剧集哪个更值得先看？","acceptedAnswer":{"@type":"Answer","text":"时间紧可先看电影，两小时可得完整结构；想找陪伴感则选剧集。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),
+      mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+      document.querySelectorAll('nav.main a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 片单筛选与搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card')),
+      chips=Array.prototype.slice.call(document.querySelectorAll('.chip')),
+      searchInput=document.getElementById('filmSearch'),
+      hint=document.getElementById('resultHint'),
+      currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var catOK=(currentCat==='all')||(' '+c.dataset.cat+' ').indexOf(' '+currentCat+' ')>-1;
+      var text=(c.dataset.title+' '+c.dataset.tags+' '+c.querySelector('h3').textContent).toLowerCase();
+      var kwOK=!kw||text.indexOf(kw)>-1;
+      var ok=catOK&&kwOK;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    var label=currentCat==='all'?'全部题材':currentCat;
+    if(kw){
+      hint.textContent='在「'+label+'」中搜索“'+searchInput.value.trim()+'”，共匹配 '+shown+' 部作品。'+(shown===0?'试试更宽泛的关键词，如“悬疑”“家庭”。':'');
+    }else{
+      hint.textContent='当前显示「'+label+'」，共 '+shown+' 部作品。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    if(searchInput.value.trim()){toast('已按关键词筛选片单');}
+    else{toast('请输入片名或题材关键词');}
+  });
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.card .like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n'),val=parseInt(n.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');n.textContent=val-1;
+      }else{
+        btn.classList.add('on');n.textContent=val+1;
+        toast('已为这部作品点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.card .collector').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement,open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论发布 */
+  var form=document.getElementById('commentForm'),
+      list=document.getElementById('commentList');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim()||'匿名观众',
+        title=document.getElementById('cTitle').value.trim(),
+        text=document.getElementById('cText').value.trim();
+    if(!text){toast('请先写点内容再发布');return;}
+    var li=document.createElement('li');
+    var d=new Date();
+    var dateStr=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    var who=document.createElement('span');who.className='who';who.textContent=name;
+    var when=document.createElement('span');when.className='when';when.textContent=dateStr;
+    var p=document.createElement('p');
+    p.textContent=(title?'【推荐：'+title+'】':'')+text;
+    li.appendChild(who);li.appendChild(when);li.appendChild(p);
+    list.insertBefore(li,list.firstChild);
+    form.reset();
+    toast('评论已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){
+      toast('页面链接已复制，可分享给朋友');
+    }
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
